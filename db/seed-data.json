@@ -1,0 +1,1755 @@
+{
+ "moments": [
+  {
+   "id": "esperando",
+   "ord": 1,
+   "kind": "momento",
+   "phase": "diag",
+   "icon": "clock",
+   "color": "#D4407F",
+   "title": "Estoy esperando resultados",
+   "subtitle": "Biopsia, BI-RADS y la espera",
+   "intro": "La espera suele ser lo más difícil. Aquí tienes lo que a otras les sirvió para llevarla y qué preguntar."
+  },
+  {
+   "id": "dx",
+   "ord": 2,
+   "kind": "momento",
+   "phase": "diag",
+   "icon": "doc",
+   "color": "#C93D82",
+   "title": "Me acaban de diagnosticar",
+   "subtitle": "Pruebas y primeras decisiones",
+   "intro": "Vas a oír muchas palabras nuevas en poco tiempo. No hace falta entenderlo todo el primer día."
+  },
+  {
+   "id": "decidir",
+   "ord": 3,
+   "kind": "momento",
+   "phase": "diag",
+   "icon": "sign",
+   "color": "#BC3B85",
+   "title": "Tengo que decidir la cirugía",
+   "subtitle": "Conservadora, mastectomía, reconstrucción",
+   "intro": "Muchas veces hay más de una opción razonable. Lo importante es que entiendas cada una y decidas tú."
+  },
+  {
+   "id": "cirugia",
+   "ord": 4,
+   "kind": "momento",
+   "phase": "trat",
+   "icon": "cross",
+   "color": "#A93A89",
+   "title": "Me van a operar",
+   "subtitle": "Antes y después de la cirugía",
+   "intro": "Prepararte antes te ahorra muchos apuros los primeros días en casa."
+  },
+  {
+   "id": "quimio",
+   "ord": 5,
+   "kind": "momento",
+   "phase": "trat",
+   "icon": "drop",
+   "color": "#96398B",
+   "title": "Empiezo la quimioterapia",
+   "subtitle": "Ciclos, efectos y trucos",
+   "intro": "Cada esquema es distinto. Pregunta siempre por el tuyo; lo de otras sirve como orientación."
+  },
+  {
+   "id": "radio",
+   "ord": 6,
+   "kind": "momento",
+   "phase": "trat",
+   "icon": "sun",
+   "color": "#823787",
+   "title": "Empiezo la radioterapia",
+   "subtitle": "Sesiones, piel y cansancio",
+   "intro": "Las sesiones son cortas pero diarias. Lo que más se nota suele aparecer hacia el final."
+  },
+  {
+   "id": "hormonal",
+   "ord": 7,
+   "kind": "momento",
+   "phase": "trat",
+   "icon": "pill",
+   "color": "#6E327E",
+   "title": "Tomo tratamiento hormonal",
+   "subtitle": "Cinco años o más",
+   "intro": "Es un tratamiento largo. Los efectos se pueden tratar: cuéntalos en consulta."
+  },
+  {
+   "id": "despues",
+   "ord": 8,
+   "kind": "momento",
+   "phase": "desp",
+   "icon": "check",
+   "color": "#5C2E74",
+   "title": "He terminado el tratamiento",
+   "subtitle": "Revisiones y miedo a la recaída",
+   "intro": "Terminar no siempre es un alivio inmediato. El después también se pasa."
+  },
+  {
+   "id": "trabajo",
+   "ord": 9,
+   "kind": "momento",
+   "phase": "desp",
+   "icon": "brief",
+   "color": "#4B2A69",
+   "title": "Vuelvo al trabajo",
+   "subtitle": "Bajas, trámites y ayudas",
+   "intro": "Las dudas de bajas y trámites las responde trabajo social. Mira también la página de trámites."
+  },
+  {
+   "id": "meta",
+   "ord": 20,
+   "kind": "tema",
+   "phase": "tema",
+   "icon": "inf",
+   "color": "#6A2A69",
+   "title": "Vivo con cáncer metastásico",
+   "subtitle": "Tratamiento continuo y calidad de vida",
+   "intro": "Aquí no encaja hablar de terminar el tratamiento. Este espacio es para quienes viven con la enfermedad."
+  },
+  {
+   "id": "familiar",
+   "ord": 21,
+   "kind": "tema",
+   "phase": "tema",
+   "icon": "users",
+   "color": "#6A2A69",
+   "title": "Soy familiar",
+   "subtitle": "Cómo acompañar sin agobiar",
+   "intro": "Acompañar también cansa. Cuidarte a ti forma parte de cuidar."
+  },
+  {
+   "id": "pareja",
+   "ord": 22,
+   "kind": "tema",
+   "phase": "tema",
+   "icon": "heart",
+   "color": "#6A2A69",
+   "title": "Pareja y sexualidad",
+   "subtitle": "Cambios en el cuerpo y en la relación",
+   "intro": "Es de lo que menos se habla en consulta y de lo que más se pregunta en los foros."
+  },
+  {
+   "id": "animo",
+   "ord": 23,
+   "kind": "tema",
+   "phase": "tema",
+   "icon": "smile",
+   "color": "#6A2A69",
+   "title": "Ánimo y miedo",
+   "subtitle": "Tristeza, miedo y cansancio emocional",
+   "intro": "Sentir miedo, tristeza o rabia es habitual. Pedir ayuda también lo es."
+  },
+  {
+   "id": "casa",
+   "ord": 24,
+   "kind": "tema",
+   "phase": "tema",
+   "icon": "home",
+   "color": "#6A2A69",
+   "title": "Contarlo en casa",
+   "subtitle": "Hijos, padres y entorno",
+   "intro": "No hay una forma perfecta de contarlo, pero sí algunas que ayudan."
+  }
+ ],
+ "questions": [
+  {
+   "moment_id": "esperando",
+   "key": "q1",
+   "text": "¿Cuánto tardó el resultado de la biopsia?",
+   "options": [
+    "Menos de 1 semana",
+    "1 a 2 semanas",
+    "2 a 4 semanas",
+    "Más de 4 semanas"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "esperando",
+   "key": "q2",
+   "text": "¿Cómo te lo comunicaron?",
+   "options": [
+    "En consulta",
+    "Por teléfono",
+    "En la app o el portal del paciente",
+    "De otra forma"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "dx",
+   "key": "q1",
+   "text": "¿Cuánto pasó desde el diagnóstico hasta empezar el tratamiento?",
+   "options": [
+    "Menos de 2 semanas",
+    "2 a 4 semanas",
+    "1 a 2 meses",
+    "Más de 2 meses"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "dx",
+   "key": "q2",
+   "text": "¿Te asignaron una enfermera gestora de casos?",
+   "options": [
+    "Sí",
+    "No",
+    "No lo sé"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "decidir",
+   "key": "q1",
+   "text": "¿Qué cirugía te hicieron?",
+   "options": [
+    "Conservadora",
+    "Mastectomía sin reconstrucción",
+    "Mastectomía con reconstrucción inmediata",
+    "Reconstrucción más adelante"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "decidir",
+   "key": "q2",
+   "text": "¿Sentiste que pudiste decidir tú?",
+   "options": [
+    "Sí, del todo",
+    "En parte",
+    "No"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "cirugia",
+   "key": "q1",
+   "text": "¿Cuántos días estuviste ingresada?",
+   "options": [
+    "Me fui el mismo día",
+    "1 o 2 días",
+    "3 a 5 días",
+    "Más de 5 días"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "cirugia",
+   "key": "q2",
+   "text": "¿Cuánto tiempo llevaste el drenaje?",
+   "options": [
+    "No llevé",
+    "Menos de 1 semana",
+    "1 a 2 semanas",
+    "Más de 2 semanas"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "quimio",
+   "key": "q1",
+   "text": "¿Usaste el gorro frío?",
+   "options": [
+    "Sí, y me ayudó",
+    "Sí, pero no me ayudó",
+    "No me lo ofrecieron",
+    "No quise"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "quimio",
+   "key": "q2",
+   "text": "¿Qué efecto te costó más?",
+   "options": [
+    "Cansancio",
+    "Náuseas",
+    "Caída del pelo",
+    "Otro"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "radio",
+   "key": "q1",
+   "text": "¿Cuántas sesiones tuviste?",
+   "options": [
+    "Menos de 10",
+    "10 a 20",
+    "Más de 20",
+    "No lo recuerdo"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "radio",
+   "key": "q2",
+   "text": "¿Cómo tuviste la piel?",
+   "options": [
+    "Sin problemas",
+    "Irritación leve",
+    "Irritación fuerte"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "hormonal",
+   "key": "q1",
+   "text": "¿Qué efecto te ha costado más?",
+   "options": [
+    "Dolor articular",
+    "Sofocos",
+    "Cansancio o ánimo",
+    "Ninguno importante"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "hormonal",
+   "key": "q2",
+   "text": "¿Has pensado en dejarlo?",
+   "options": [
+    "No",
+    "Sí, y lo hablé con mi equipo",
+    "Me cambiaron de fármaco",
+    "Lo dejé"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "despues",
+   "key": "q1",
+   "text": "¿Cada cuánto son tus revisiones?",
+   "options": [
+    "Cada 3 meses",
+    "Cada 6 meses",
+    "Una vez al año",
+    "No lo sé"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "despues",
+   "key": "q2",
+   "text": "¿Pediste apoyo psicológico?",
+   "options": [
+    "Sí, y me ayudó",
+    "Sí, pero no me ayudó",
+    "No lo necesité",
+    "No sabía que podía"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "trabajo",
+   "key": "q1",
+   "text": "¿Cuánto duró tu baja?",
+   "options": [
+    "Menos de 6 meses",
+    "6 a 12 meses",
+    "Más de 12 meses",
+    "No cogí baja"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "trabajo",
+   "key": "q2",
+   "text": "¿Volviste con adaptación del puesto?",
+   "options": [
+    "Sí",
+    "No",
+    "No volví"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "meta",
+   "key": "q1",
+   "text": "¿Cuánto tiempo llevas con cáncer metastásico?",
+   "options": [
+    "Menos de 1 año",
+    "1 a 3 años",
+    "3 a 5 años",
+    "Más de 5 años"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "meta",
+   "key": "q2",
+   "text": "¿Te han ofrecido algún ensayo clínico?",
+   "options": [
+    "Sí, y participo",
+    "Sí, pero no entré",
+    "No"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "familiar",
+   "key": "q1",
+   "text": "¿Qué relación tienes con la paciente?",
+   "options": [
+    "Pareja",
+    "Hija o hijo",
+    "Madre o padre",
+    "Amiga u otra"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "familiar",
+   "key": "q2",
+   "text": "¿Qué te costó más?",
+   "options": [
+    "Acompañar a las consultas",
+    "Saber qué decir",
+    "Cuidarme a mí",
+    "Organizar la casa"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "pareja",
+   "key": "q1",
+   "text": "¿Cambió tu vida sexual con el tratamiento?",
+   "options": [
+    "Mucho",
+    "Algo",
+    "Nada"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "pareja",
+   "key": "q2",
+   "text": "¿Lo hablaste en consulta?",
+   "options": [
+    "Sí, y me ayudaron",
+    "Sí, pero no me ayudaron",
+    "No me atreví",
+    "No lo necesité"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "animo",
+   "key": "q1",
+   "text": "¿Cuándo fue lo más duro emocionalmente?",
+   "options": [
+    "Al diagnóstico",
+    "Durante el tratamiento",
+    "Al terminar",
+    "En las revisiones"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "animo",
+   "key": "q2",
+   "text": "¿Pediste ayuda psicológica?",
+   "options": [
+    "Sí, y me ayudó",
+    "Sí, pero no me ayudó",
+    "No",
+    "No sabía que podía"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": "casa",
+   "key": "q1",
+   "text": "¿A quién te costó más contárselo?",
+   "options": [
+    "A mis hijos",
+    "A mis padres",
+    "A mi pareja",
+    "En el trabajo"
+   ],
+   "allow_free": 0,
+   "ord": 0,
+   "audience": "all"
+  },
+  {
+   "moment_id": "casa",
+   "key": "q2",
+   "text": "¿Pediste orientación para contarlo?",
+   "options": [
+    "Sí",
+    "No",
+    "No sabía que existía"
+   ],
+   "allow_free": 0,
+   "ord": 1,
+   "audience": "all"
+  },
+  {
+   "moment_id": null,
+   "key": "edad",
+   "text": "¿Qué edad tenías al diagnóstico?",
+   "options": [
+    "Menos de 40",
+    "40 a 49",
+    "50 a 59",
+    "60 o más"
+   ],
+   "allow_free": 0,
+   "ord": 10,
+   "audience": "paciente"
+  },
+  {
+   "moment_id": null,
+   "key": "sub",
+   "text": "¿Qué subtipo te dijeron?",
+   "options": [
+    "Hormonal (RH+ / HER2−)",
+    "HER2+",
+    "Triple negativo",
+    "No lo sé"
+   ],
+   "allow_free": 0,
+   "ord": 11,
+   "audience": "paciente"
+  },
+  {
+   "moment_id": null,
+   "key": "help",
+   "text": "¿Qué fue lo que más te ayudó?",
+   "options": [
+    "Ir acompañada",
+    "Apuntarlo todo",
+    "Hablar con otras pacientes",
+    "Apoyo psicológico"
+   ],
+   "allow_free": 1,
+   "ord": 12,
+   "audience": "paciente"
+  },
+  {
+   "moment_id": null,
+   "key": "edad",
+   "text": "¿Qué edad tenía ella al diagnóstico?",
+   "options": [
+    "Menos de 40",
+    "40 a 49",
+    "50 a 59",
+    "60 o más"
+   ],
+   "allow_free": 0,
+   "ord": 10,
+   "audience": "familiar"
+  },
+  {
+   "moment_id": null,
+   "key": "sub",
+   "text": "¿Qué subtipo le dijeron?",
+   "options": [
+    "Hormonal (RH+ / HER2−)",
+    "HER2+",
+    "Triple negativo",
+    "No lo sé"
+   ],
+   "allow_free": 0,
+   "ord": 11,
+   "audience": "familiar"
+  },
+  {
+   "moment_id": null,
+   "key": "help",
+   "text": "¿Qué fue lo que más os ayudó?",
+   "options": [
+    "Ir juntas a las consultas",
+    "Repartir tareas",
+    "Hablar con otras familias",
+    "Apoyo psicológico"
+   ],
+   "allow_free": 1,
+   "ord": 12,
+   "audience": "familiar"
+  }
+ ],
+ "hospitals": [
+  {
+   "id": "12oct",
+   "name": "Hospital Universitario 12 de Octubre",
+   "municipality": "Madrid",
+   "kind": "pub",
+   "grupo": 3,
+   "breast_unit": "Unidad de mama acreditada por la SESPM",
+   "breast_url": "https://www.comunidad.madrid/node/52091",
+   "note": null
+  },
+  {
+   "id": "clinico",
+   "name": "Hospital Clínico San Carlos",
+   "municipality": "Madrid",
+   "kind": "pub",
+   "grupo": 3,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "fjd",
+   "name": "Hospital Universitario Fundación Jiménez Díaz",
+   "municipality": "Madrid",
+   "kind": "pub",
+   "grupo": 3,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "gm",
+   "name": "Hospital General Universitario Gregorio Marañón",
+   "municipality": "Madrid",
+   "kind": "pub",
+   "grupo": 3,
+   "breast_unit": "Unidad de mama acreditada por la SESPM (2024)",
+   "breast_url": "https://www.comunidad.madrid/hospital/gregoriomaranon/noticia/69486",
+   "note": null
+  },
+  {
+   "id": "lapaz",
+   "name": "Hospital Universitario La Paz",
+   "municipality": "Madrid",
+   "kind": "pub",
+   "grupo": 3,
+   "breast_unit": "Unidad de mama acreditada por la SESPM desde 2015",
+   "breast_url": "https://www.comunidad.madrid/hospital/lapaz/node/444",
+   "note": null
+  },
+  {
+   "id": "princesa",
+   "name": "Hospital Universitario de La Princesa",
+   "municipality": "Madrid",
+   "kind": "pub",
+   "grupo": 3,
+   "breast_unit": "Tiene Unidad de Patología Mamaria",
+   "breast_url": "https://www.comunidad.madrid/press-releases/download/79412",
+   "note": null
+  },
+  {
+   "id": "phierro",
+   "name": "Hospital Universitario Puerta de Hierro Majadahonda",
+   "municipality": "Majadahonda",
+   "kind": "pub",
+   "grupo": 3,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "rcajal",
+   "name": "Hospital Universitario Ramón y Cajal",
+   "municipality": "Madrid",
+   "kind": "pub",
+   "grupo": 3,
+   "breast_unit": "Unidad de mama acreditada por la SESPM como unidad de excelencia (2015)",
+   "breast_url": "https://www.redaccionmedica.com/autonomias/madrid/20150112/patologia-mamaria-del-ramon-cajal-recibe-la-acreditacion-de-unidad-excelencia/334601_0.html",
+   "note": null
+  },
+  {
+   "id": "gomezulla",
+   "name": "Hospital Central de la Defensa Gómez Ulla",
+   "municipality": "Madrid",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "fuenla",
+   "name": "Hospital Universitario de Fuenlabrada",
+   "municipality": "Fuenlabrada",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "alcorcon",
+   "name": "Hospital Universitario Fundación Alcorcón",
+   "municipality": "Alcorcón",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "getafe",
+   "name": "Hospital Universitario de Getafe",
+   "municipality": "Getafe",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "ileonor",
+   "name": "Hospital Universitario Infanta Leonor",
+   "municipality": "Madrid",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "isofia",
+   "name": "Hospital Universitario Infanta Sofía",
+   "municipality": "San Sebastián de los Reyes",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": "Unidad de mama acreditada por la SESPM (2020)",
+   "breast_url": "https://www.comunidad.madrid/noticias/2020/11/23/acreditada-unidad-mama-hospital-universitario-infanta-sofia",
+   "note": null
+  },
+  {
+   "id": "mostoles",
+   "name": "Hospital Universitario de Móstoles",
+   "municipality": "Móstoles",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "pasturias",
+   "name": "Hospital Universitario Príncipe de Asturias",
+   "municipality": "Alcalá de Henares",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "rjc",
+   "name": "Hospital Universitario Rey Juan Carlos",
+   "municipality": "Móstoles",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "sochoa",
+   "name": "Hospital Universitario Severo Ochoa",
+   "municipality": "Leganés",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "torrejon",
+   "name": "Hospital Universitario de Torrejón",
+   "municipality": "Torrejón de Ardoz",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "villalba",
+   "name": "Hospital Universitario General de Villalba",
+   "municipality": "Collado Villalba",
+   "kind": "pub",
+   "grupo": 2,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "escorial",
+   "name": "Hospital El Escorial",
+   "municipality": "San Lorenzo de El Escorial",
+   "kind": "pub",
+   "grupo": 1,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "henares",
+   "name": "Hospital Universitario del Henares",
+   "municipality": "Coslada",
+   "kind": "pub",
+   "grupo": 1,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "icristina",
+   "name": "Hospital Universitario Infanta Cristina",
+   "municipality": "Parla",
+   "kind": "pub",
+   "grupo": 1,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "ielena",
+   "name": "Hospital Universitario Infanta Elena",
+   "municipality": "Valdemoro",
+   "kind": "pub",
+   "grupo": 1,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "sureste",
+   "name": "Hospital Universitario del Sureste",
+   "municipality": "Arganda del Rey",
+   "kind": "pub",
+   "grupo": 1,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "tajo",
+   "name": "Hospital Universitario del Tajo",
+   "municipality": "Aranjuez",
+   "kind": "pub",
+   "grupo": 1,
+   "breast_unit": null,
+   "breast_url": null,
+   "note": null
+  },
+  {
+   "id": "hmsan",
+   "name": "Hospital Universitario HM Sanchinarro",
+   "municipality": "Madrid",
+   "kind": "priv",
+   "grupo": 0,
+   "breast_unit": "Unidad de mama acreditada por la SESPM (2022), primera de la sanidad privada madrileña",
+   "breast_url": "https://www.hmhospitales.com/prensa-hm/notasprensa-hm/SiteAssets/prensa/notas-de-prensa/hm-sanchinarro-primer-centro-de-la-sanidad-privada/NP%20ACREDITACI%C3%93N%20SESPM%20HM%20SANCHINARRO.doc",
+   "note": null
+  },
+  {
+   "id": "qpozuelo",
+   "name": "Hospital Universitario Quirónsalud Pozuelo",
+   "municipality": "Pozuelo de Alarcón",
+   "kind": "priv",
+   "grupo": 0,
+   "breast_unit": "Tiene Unidad Integral de Mama",
+   "breast_url": "https://www.quironsalud.com/pozuelo/es/servicios-medicos/oncologia/unidades/tumores-mama",
+   "note": "Hasta 2026 se llamaba Hospital Universitario Quirónsalud Madrid."
+  },
+  {
+   "id": "mda",
+   "name": "MD Anderson Cancer Center Madrid",
+   "municipality": "Madrid",
+   "kind": "priv",
+   "grupo": 0,
+   "breast_unit": "Tiene Unidad Multidisciplinar de Mama",
+   "breast_url": "https://www.alimarket.es/sanidad/noticia/299135/el-centro-md-anderson-madrid-refuerza-su-proyecto-con-una-nueva-unidad-de-mama",
+   "note": null
+  }
+ ],
+ "sources": [
+  {
+   "id": "g1",
+   "moment_id": null,
+   "topic": "general",
+   "kind": "estudio",
+   "text": "Lo que más valoran las pacientes es conocer las vivencias de otras, por encima de la información médica.",
+   "label": "Síntesis de estudios (JMIR 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7420822",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "g2",
+   "moment_id": null,
+   "topic": "general",
+   "kind": "indice",
+   "text": "La pregunta de fondo en muchos hilos es «¿a alguien le pasa lo mismo?», afinada por subtipo, fármaco o situación.",
+   "label": "Foro AECC: alguien que le pase lo mismo",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/alguien-que-le-pase-mismo",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "g3",
+   "moment_id": "familiar",
+   "topic": "familiar",
+   "kind": "indice",
+   "text": "Muchos hilos del foro los abre un familiar: hijas, parejas, maridos.",
+   "label": "Foro AECC (índice)",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "g4",
+   "moment_id": null,
+   "topic": "general",
+   "kind": "indice",
+   "text": "Muchas preguntas prácticas del foro español se quedan sin respuesta.",
+   "label": "Foro AECC (índice)",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "g5",
+   "moment_id": null,
+   "topic": "general",
+   "kind": "estudio",
+   "text": "En España echan en falta información fiable en español ajustada a su caso, testimonios menos pesimistas y webs que unan experiencia vivida y evidencia médica. El estudio es de 2013.",
+   "label": "Gaceta Sanitaria 2013",
+   "url": "https://scielosp.org/pdf/gs/2013.v27n3/241-247/es",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "g6",
+   "moment_id": null,
+   "topic": "general",
+   "kind": "estudio",
+   "text": "Los testimonios de foros y blogs les generan angustia.",
+   "label": "Gaceta Sanitaria 2013",
+   "url": "https://scielosp.org/pdf/gs/2013.v27n3/241-247/es",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "g7",
+   "moment_id": null,
+   "topic": "general",
+   "kind": "paciente",
+   "text": "En el foro hay desinformación: un usuario atribuía una curación a zumos, y había enlaces comerciales.",
+   "label": "Foro AECC",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama",
+   "reliability": "No registrado"
+  },
+  {
+   "id": "g8",
+   "moment_id": null,
+   "topic": "general",
+   "kind": "estudio",
+   "text": "Al principio domina el diagnóstico; con el tiempo crecen lo personal, la vida diaria y la nutrición.",
+   "label": "Análisis longitudinal de un foro",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5708301",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "e1",
+   "moment_id": "esperando",
+   "topic": "esperando",
+   "kind": "indice",
+   "text": "Hay muchos hilos sobre BI-RADS 3, 4 y 5. Uno sobre BI-RADS 4 tiene 33 comentarios.",
+   "label": "Foro AECC (índice)",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "e2",
+   "moment_id": "esperando",
+   "topic": "esperando",
+   "kind": "estudio",
+   "text": "Con los primeros síntomas ya buscan en Internet qué pueden significar.",
+   "label": "Síntesis de estudios (JMIR 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7420822",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "e3",
+   "moment_id": "esperando",
+   "topic": "esperando",
+   "kind": "indice",
+   "text": "Preguntan en qué consiste la biopsia y cuánto tarda el resultado. No quedaron registrados plazos concretos.",
+   "label": "Foro AECC: esperando resultados de la biopsia",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/esperando-resultados-biopsia-mama",
+   "reliability": "Probable"
+  },
+  {
+   "id": "e4",
+   "moment_id": "esperando",
+   "topic": "esperando",
+   "kind": "indice",
+   "text": "Preguntan qué es el arpón que se coloca antes de la cirugía.",
+   "label": "Foro AECC (índice)",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama",
+   "reliability": "No registrado"
+  },
+  {
+   "id": "e5",
+   "moment_id": "esperando",
+   "topic": "esperando",
+   "kind": "estudio",
+   "text": "Biopsia, informe de patología, estadio y tiempos de espera de las pruebas son las dudas diagnósticas más recogidas en 47 estudios.",
+   "label": "Síntesis de estudios (JMIR 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7420822",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "d1",
+   "moment_id": "dx",
+   "topic": "dx",
+   "kind": "paciente",
+   "text": "A una paciente le dijeron que no habría quimio y después fueron 16 ciclos. El plan cambió sin que nadie la avisara de que podía pasar.",
+   "label": "Foro AECC",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama",
+   "reliability": "No registrado"
+  },
+  {
+   "id": "d2",
+   "moment_id": "dx",
+   "topic": "dx",
+   "kind": "paciente",
+   "text": "En el foro inglés lo confirman: la biopsia es preliminar y el tratamiento se define tras la cirugía.",
+   "label": "Breastcancer.org: What do you wish you had known",
+   "url": "https://community.breastcancer.org/en/discussion/comment/5876951",
+   "reliability": "Probable"
+  },
+  {
+   "id": "d3",
+   "moment_id": "dx",
+   "topic": "dx",
+   "kind": "paciente",
+   "text": "Una paciente operada en julio seguía sin plan de oncología a mediados de agosto.",
+   "label": "Foro AECC",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama",
+   "reliability": "No registrado"
+  },
+  {
+   "id": "d4",
+   "moment_id": "dx",
+   "topic": "dx",
+   "kind": "paciente",
+   "text": "Una mujer de 34 años recibió el diagnóstico en pleno tratamiento de fertilidad.",
+   "label": "Foro AECC",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama",
+   "reliability": "No registrado"
+  },
+  {
+   "id": "d5",
+   "moment_id": "dx",
+   "topic": "dx",
+   "kind": "estudio",
+   "text": "Durante todo el proceso necesitan traducir la jerga médica y aclarar lo que no entendieron en consulta.",
+   "label": "Síntesis de estudios (JMIR 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7420822",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "d6",
+   "moment_id": "dx",
+   "topic": "dx",
+   "kind": "paciente",
+   "text": "Preguntan si es normal que las operen en una o dos semanas.",
+   "label": "Foro AECC: diagnóstico y operación",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/diagnostico-operacion",
+   "reliability": "Probable"
+  },
+  {
+   "id": "d7",
+   "moment_id": "dx",
+   "topic": "dx",
+   "kind": "estudio",
+   "text": "Segundas opiniones y cómo comunicarse con el médico son necesidades de información recogidas en los estudios.",
+   "label": "Síntesis de estudios (JMIR 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7420822",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "d8",
+   "moment_id": "dx",
+   "topic": "dx",
+   "kind": "estudio",
+   "text": "El pronóstico (supervivencia y riesgo de recaída) es una necesidad de información desde el principio.",
+   "label": "Síntesis de estudios (JMIR 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7420822",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "c1",
+   "moment_id": "decidir",
+   "topic": "decidir",
+   "kind": "paciente",
+   "text": "A una paciente sus médicos le dijeron que la cirugía conservadora y la mastectomía eran igual de eficaces en su caso, y no sabía cuál elegir.",
+   "label": "Foro AECC: mastectomía o tratamiento conservador",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/masectomia-o-tratamiento-conservador-con-sesiones-radioterapia",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "c2",
+   "moment_id": "decidir",
+   "topic": "decidir",
+   "kind": "paciente",
+   "text": "El cirujano plástico de una paciente decía que el expansor era incompatible con la radioterapia; otras tres contaron que la recibieron con el expansor puesto.",
+   "label": "Foro AECC: expansor y radioterapia",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/expansor-radioterapia",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "c3",
+   "moment_id": "decidir",
+   "topic": "decidir",
+   "kind": "paciente",
+   "text": "Alguien preguntó dónde comprar un bañador con relleno asequible. No obtuvo ninguna respuesta.",
+   "label": "Foro AECC: bañador con relleno",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/banador-con-relleno",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "c4",
+   "moment_id": "decidir",
+   "topic": "decidir",
+   "kind": "paciente",
+   "text": "Alguien preguntó dónde tatuarse el pezón. No obtuvo ninguna respuesta.",
+   "label": "Foro AECC: tatuaje de pezón",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/tatuaje-pezon",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "c5",
+   "moment_id": "decidir",
+   "topic": "decidir",
+   "kind": "estudio",
+   "text": "La reconstrucción (si hacérsela, de qué tipo y cuándo) y sus alternativas (prótesis, sujetadores, bañadores) son necesidades de información recogidas en los estudios.",
+   "label": "Síntesis de estudios (JMIR 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7420822",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "o1",
+   "moment_id": "cirugia",
+   "topic": "cirugia",
+   "kind": "paciente",
+   "text": "Hay un hilo sobre los plazos entre el diagnóstico y la operación. Los detalles no quedaron registrados.",
+   "label": "Foro AECC: diagnóstico y operación",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/diagnostico-operacion",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "o2",
+   "moment_id": "cirugia",
+   "topic": "cirugia",
+   "kind": "fragmento",
+   "text": "En Reddit preguntan cuándo se resuelve la zona dura y dormida tras una tumorectomía. Solo se vio en un buscador.",
+   "label": "Resultados de búsqueda de r/breastcancer",
+   "url": null,
+   "reliability": "Fragmento"
+  },
+  {
+   "id": "q1",
+   "moment_id": "quimio",
+   "topic": "quimio",
+   "kind": "paciente",
+   "text": "Port-a-cath: a una paciente le dijeron que no lo notaría y tuvo un dolor que describe como incapacitante; a otra se le pasó al quitarle los puntos.",
+   "label": "Foro AECC: port a cath",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/port-cath",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "q2",
+   "moment_id": "quimio",
+   "topic": "quimio",
+   "kind": "paciente",
+   "text": "Alguien preguntó si se puede jugar al pádel o nadar con el port. No obtuvo respuesta.",
+   "label": "Foro AECC: port a cath",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/port-cath",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "q3",
+   "moment_id": "quimio",
+   "topic": "quimio",
+   "kind": "paciente",
+   "text": "Gorro frío: dos resultados opuestos. Una paciente perdió un 40 % del pelo y otra casi todo el pelo de la parte frontal.",
+   "label": "Foro AECC: gorro frío",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/gorro-frio-evitar-caida-pelo",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "q4",
+   "moment_id": "quimio",
+   "topic": "quimio",
+   "kind": "paciente",
+   "text": "Una paciente estuvo un mes con picor por el taxol sin encontrar solución.",
+   "label": "Foro AECC",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama",
+   "reliability": "No registrado"
+  },
+  {
+   "id": "q5",
+   "moment_id": "quimio",
+   "topic": "quimio",
+   "kind": "indice",
+   "text": "En el foro de quimioterapia de Breast Cancer Now domina el pelo: los plazos de caída y el gorro frío están entre lo más visto.",
+   "label": "Breast Cancer Now: foro de quimioterapia",
+   "url": "https://forum.breastcancernow.org/c/going-through-breast-cancer-treatment/chemotherapy/32",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "q6",
+   "moment_id": "quimio",
+   "topic": "quimio",
+   "kind": "paciente",
+   "text": "Truco de pacientes: usar cubiertos de plástico para el sabor metálico.",
+   "label": "Breastcancer.org: trucos para la quimio",
+   "url": "https://community.breastcancer.org/forum/69/topics/839070",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "q7",
+   "moment_id": "quimio",
+   "topic": "quimio",
+   "kind": "paciente",
+   "text": "Truco de pacientes: hielo en la boca durante la infusión.",
+   "label": "Breastcancer.org: trucos para la quimio",
+   "url": "https://community.breastcancer.org/forum/69/topics/839070",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "q8",
+   "moment_id": "quimio",
+   "topic": "quimio",
+   "kind": "fragmento",
+   "text": "En Reddit hay una lista grande de consejos, ordenada por categorías, de alguien que acababa de terminar el tratamiento (226 votos). No se pudo leer.",
+   "label": "Resultados de búsqueda de r/breastcancer",
+   "url": null,
+   "reliability": "Fragmento"
+  },
+  {
+   "id": "q9",
+   "moment_id": "quimio",
+   "topic": "quimio",
+   "kind": "fragmento",
+   "text": "En Reddit preguntan si se puede seguir entrenando durante la quimio.",
+   "label": "Resultados de búsqueda de r/breastcancer",
+   "url": null,
+   "reliability": "Fragmento"
+  },
+  {
+   "id": "q10",
+   "moment_id": "quimio",
+   "topic": "quimio",
+   "kind": "estudio",
+   "text": "Las pacientes necesitan distinguir si un síntoma viene del tratamiento o de la enfermedad.",
+   "label": "Síntesis de estudios (JMIR 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7420822",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "r1",
+   "moment_id": "radio",
+   "topic": "radio",
+   "kind": "paciente",
+   "text": "Preguntan cuándo empieza la radioterapia y si es diaria, para organizarse en el trabajo. La respuesta que recibieron: de lunes a viernes y unos 10 minutos por sesión.",
+   "label": "Foro AECC: sesiones de radioterapia",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/como-son-ls-sesiones-radioterapia",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "h1",
+   "moment_id": "hormonal",
+   "topic": "hormonal",
+   "kind": "indice",
+   "text": "El hilo sobre tamoxifeno es el más largo del foro de cáncer de mama de la AECC: 51 comentarios en 13 años.",
+   "label": "Foro AECC: efectos secundarios tamoxifeno",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/efectos-secundarios-tamoxifeno",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "h2",
+   "moment_id": "hormonal",
+   "topic": "hormonal",
+   "kind": "paciente",
+   "text": "Efectos más citados en ese hilo: dolor articular (unas 12 personas), sofocos (unas 9) y pérdida de memoria (unas 6). Recuento aproximado.",
+   "label": "Foro AECC: efectos secundarios tamoxifeno",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/efectos-secundarios-tamoxifeno",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "h3",
+   "moment_id": "hormonal",
+   "topic": "hormonal",
+   "kind": "paciente",
+   "text": "Lo que dicen que les ayuda: ejercicio y cambiar de marca de genérico. Algunas mencionan cúrcuma y colágeno, que son remedios sin revisión médica: cualquier suplemento hay que consultarlo antes.",
+   "label": "Foro AECC: efectos secundarios tamoxifeno",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/efectos-secundarios-tamoxifeno",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "h4",
+   "moment_id": "hormonal",
+   "topic": "hormonal",
+   "kind": "paciente",
+   "text": "Varias lo dejaron, y se quejan de que el médico no confirma si el síntoma es del fármaco.",
+   "label": "Foro AECC: efectos secundarios tamoxifeno",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/efectos-secundarios-tamoxifeno",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "h5",
+   "moment_id": "hormonal",
+   "topic": "hormonal",
+   "kind": "paciente",
+   "text": "Alguien preguntó si los efectos desaparecen al terminar. Sin respuesta desde 2013.",
+   "label": "Foro AECC: efectos secundarios tamoxifeno",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/efectos-secundarios-tamoxifeno",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "h6",
+   "moment_id": "hormonal",
+   "topic": "hormonal",
+   "kind": "fragmento",
+   "text": "En Reddit, una paciente de 32 años deja el tamoxifeno a los cinco años para buscar un embarazo y pregunta por la vuelta de la regla.",
+   "label": "Resultados de búsqueda de r/breastcancer",
+   "url": null,
+   "reliability": "Fragmento"
+  },
+  {
+   "id": "p1",
+   "moment_id": "despues",
+   "topic": "despues",
+   "kind": "estudio",
+   "text": "El miedo a la recaída es la preocupación número uno de las supervivientes.",
+   "label": "Revisión sistemática (Psycho-Oncology 2014)",
+   "url": "https://zendy.io/title/10.1002/pon.3432",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "p2",
+   "moment_id": "despues",
+   "topic": "despues",
+   "kind": "estudio",
+   "text": "Necesidades no cubiertas en supervivientes: actividad diaria (54 %), sexualidad (52 %) y miedo a la recaída (50 %).",
+   "label": "BMC Cancer 2023",
+   "url": "https://bmccancer.biomedcentral.com/counter/pdf/10.1186/s12885-023-11087-8.pdf",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "p3",
+   "moment_id": "despues",
+   "topic": "despues",
+   "kind": "estudio",
+   "text": "En esta fase, Internet es casi su única fuente de información.",
+   "label": "Gaceta Sanitaria 2013",
+   "url": "https://scielosp.org/pdf/gs/2013.v27n3/241-247/es",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "p4",
+   "moment_id": "despues",
+   "topic": "despues",
+   "kind": "estudio",
+   "text": "Secuelas que preocupan: linfedema, salud ósea y dolor.",
+   "label": "Síntesis de estudios (JMIR 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7420822",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "p5",
+   "moment_id": "despues",
+   "topic": "despues",
+   "kind": "paciente",
+   "text": "En el foro inglés avisan del bajón emocional al terminar el tratamiento.",
+   "label": "Breastcancer.org: What do you wish you had known",
+   "url": "https://community.breastcancer.org/en/discussion/comment/5876951",
+   "reliability": "Probable"
+  },
+  {
+   "id": "p6",
+   "moment_id": "despues",
+   "topic": "despues",
+   "kind": "indice",
+   "text": "El hilo «Triple negativo curado» suma 63 comentarios entre 2019 y 2026: buscan supervivientes a largo plazo de su mismo subtipo.",
+   "label": "Foro AECC: triple negativo curado",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/triple-negativo-curado",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "p7",
+   "moment_id": "despues",
+   "topic": "despues",
+   "kind": "indice",
+   "text": "Hay hilos sobre marcadores tumorales que suben y recidivas tras años.",
+   "label": "Foro AECC (índice)",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama",
+   "reliability": "No registrado"
+  },
+  {
+   "id": "t1",
+   "moment_id": "trabajo",
+   "topic": "trabajo",
+   "kind": "oficial",
+   "text": "La baja (incapacidad temporal) dura hasta 365 días, prorrogables 180 más: 545 en total. Al cumplir 365 días, el control pasa al INSS.",
+   "label": "Cuestiones Laborales (resumen de la Ley General de la Seguridad Social)",
+   "url": "https://www.cuestioneslaborales.es/duracion-baja-medica-partes/",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "t2",
+   "moment_id": "trabajo",
+   "topic": "trabajo",
+   "kind": "paciente",
+   "text": "Una paciente con neuropatía preguntó si podían despedirla al volver. Solo le remitieron a un teléfono.",
+   "label": "Foro AECC: volver al trabajo",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/volver-trabajo",
+   "reliability": "Probable"
+  },
+  {
+   "id": "t3",
+   "moment_id": "trabajo",
+   "topic": "trabajo",
+   "kind": "paciente",
+   "text": "Otra no conseguía turno fijo de mañana tras hacer noches de 10 horas. No obtuvo ninguna respuesta.",
+   "label": "Foro AECC: cáncer de mama y trabajo",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/cancer-mama-trabajo",
+   "reliability": "Probable"
+  },
+  {
+   "id": "m1",
+   "moment_id": "meta",
+   "topic": "meta",
+   "kind": "paciente",
+   "text": "Buscan a quien tome su mismo fármaco: hay un hilo sobre ribociclib, y en el índice aparecen abemaciclib y neratinib.",
+   "label": "Foro AECC: efectos secundarios ribociclib",
+   "url": "https://www.contraelcancer.es/es/red-social/cancer-mama/efectos-secundarios-ribociclib",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "m2",
+   "moment_id": "meta",
+   "topic": "meta",
+   "kind": "indice",
+   "text": "Los foros grandes dan un espacio propio al cáncer metastásico y a los cuidadores.",
+   "label": "Breastcancer.org: foros por diagnóstico",
+   "url": "https://community.breastcancer.org/categories/connecting-with-others-who-have-a-similar-diagnosis",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "pa1",
+   "moment_id": "pareja",
+   "topic": "pareja",
+   "kind": "indice",
+   "text": "En Carenity, el hilo sobre la pareja tiene 153 respuestas, de los más activos.",
+   "label": "Carenity: foro de cáncer de mama",
+   "url": "https://www.carenity.es/foro/cancer-de-seno/viviendo-con-cancer-de-seno-753",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "pa2",
+   "moment_id": "pareja",
+   "topic": "pareja",
+   "kind": "indice",
+   "text": "Breastcancer.org tiene foros propios de sexo y pareja, fertilidad y familia.",
+   "label": "Breastcancer.org: Managing life with cancer",
+   "url": "https://community.breastcancer.org/en/categories/managing-life-with-cancer",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "a1",
+   "moment_id": "animo",
+   "topic": "animo",
+   "kind": "indice",
+   "text": "En Carenity, el hilo sobre cómo mantener el ánimo tiene 269 respuestas: el más activo.",
+   "label": "Carenity: foro de cáncer de mama",
+   "url": "https://www.carenity.es/foro/cancer-de-seno/viviendo-con-cancer-de-seno-753",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "a2",
+   "moment_id": "animo",
+   "topic": "animo",
+   "kind": "fragmento",
+   "text": "Muchas pacientes expresan miedo y frustración por necesidades emocionales y económicas sin cubrir.",
+   "label": "WebMD, noviembre de 2024",
+   "url": "https://www.webmd.com/breast-cancer/news/20241121/cm/breast-cancer-community-finds-safe-haven-on-reddit",
+   "reliability": "Fragmento"
+  },
+  {
+   "id": "ca1",
+   "moment_id": "casa",
+   "topic": "casa",
+   "kind": "estudio",
+   "text": "Cómo contárselo a la familia aparece como necesidad de información.",
+   "label": "Síntesis de estudios (JMIR 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7420822",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "hs1",
+   "moment_id": null,
+   "topic": "hospitales",
+   "kind": "oficial",
+   "text": "La red pública madrileña (SERMAS) tiene 26 hospitales generales, clasificados por complejidad en grupos 3, 2 y 1.",
+   "label": "Comunidad de Madrid: red de hospitales del SERMAS",
+   "url": "https://www.comunidad.madrid/node/75479",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "hs2",
+   "moment_id": null,
+   "topic": "hospitales",
+   "kind": "oficial",
+   "text": "Unidades de mama acreditadas por la SESPM con fuente publicada: 12 de Octubre, Gregorio Marañón (2024), La Paz (desde 2015), Infanta Sofía (2020) y HM Sanchinarro (2022). Ramón y Cajal se acreditó en 2015, sin confirmar si sigue vigente.",
+   "label": "Comunidad de Madrid y notas de los hospitales",
+   "url": "https://www.comunidad.madrid/node/75479",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "hs3",
+   "moment_id": null,
+   "topic": "hospitales",
+   "kind": "oficial",
+   "text": "La Princesa, Quirónsalud Pozuelo y MD Anderson Madrid tienen unidad de mama (sin dato de acreditación).",
+   "label": "Comunidad de Madrid y webs de los hospitales",
+   "url": "https://www.comunidad.madrid/node/75479",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "en1",
+   "moment_id": null,
+   "topic": "ensayos",
+   "kind": "oficial",
+   "text": "Los ensayos autorizados en España están en el Registro Español de Estudios Clínicos (REec) de la AEMPS. Los internacionales, en ClinicalTrials.gov y en el registro europeo CTIS. Si te interesa uno, pregúntalo a tu oncóloga.",
+   "label": "REec (AEMPS)",
+   "url": "https://reec.aemps.es/",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "ay1",
+   "moment_id": null,
+   "topic": "ayuda",
+   "kind": "oficial",
+   "text": "024: línea de atención a la conducta suicida. Nacional, gratuita, confidencial y 24 horas. Si hay peligro inmediato, 112.",
+   "label": "Ministerio de Sanidad",
+   "url": "https://www.sanidad.gob.es/en/linea024/home.htm",
+   "reliability": "Confirmado"
+  },
+  {
+   "id": "ay2",
+   "moment_id": null,
+   "topic": "ayuda",
+   "kind": "oficial",
+   "text": "900 100 036: teléfono gratuito de la Asociación Española Contra el Cáncer, 24 horas los 365 días.",
+   "label": "Memoria AECC 2024",
+   "url": "https://transparencia.contraelcancer.es/wp-content/uploads/2025/05/memoria-AECC-2024.pdf",
+   "reliability": "Confirmado"
+  }
+ ],
+ "terms": [
+  {
+   "key": "birads",
+   "term": "BI-RADS",
+   "definition": "Escala del 0 al 6 que describe lo que se ve en una mamografía o ecografía. Del 4 en adelante suele indicarse biopsia.",
+   "moment_id": "esperando"
+  },
+  {
+   "key": "biopsia",
+   "term": "Biopsia",
+   "definition": "Extracción de una pequeña muestra de tejido para analizarla. Es la prueba que confirma o descarta el cáncer.",
+   "moment_id": "esperando"
+  },
+  {
+   "key": "estadio",
+   "term": "Estadio",
+   "definition": "Grado de extensión del tumor: tamaño, si afecta a ganglios y si se ha extendido a otros órganos.",
+   "moment_id": "dx"
+  },
+  {
+   "key": "receptores",
+   "term": "Receptores hormonales",
+   "definition": "Indican si el tumor crece con estrógenos o progesterona. Si son positivos, suele indicarse tratamiento hormonal.",
+   "moment_id": "dx"
+  },
+  {
+   "key": "her2",
+   "term": "HER2",
+   "definition": "Proteína que algunos tumores tienen en exceso. Si es positivo, hay tratamientos dirigidos contra ella.",
+   "moment_id": "dx"
+  },
+  {
+   "key": "centinela",
+   "term": "Ganglio centinela",
+   "definition": "El primer ganglio de la axila al que llegaría el tumor. Se analiza para saber si hay afectación ganglionar.",
+   "moment_id": "dx"
+  },
+  {
+   "key": "tumorectomia",
+   "term": "Tumorectomía",
+   "definition": "Cirugía conservadora: se extirpa el tumor con un margen de tejido sano y se conserva la mama.",
+   "moment_id": "decidir"
+  },
+  {
+   "key": "mastectomia",
+   "term": "Mastectomía",
+   "definition": "Extirpación de toda la mama.",
+   "moment_id": "decidir"
+  },
+  {
+   "key": "reconstruccion",
+   "term": "Reconstrucción",
+   "definition": "Cirugía para recrear la forma de la mama, en la misma operación o más adelante.",
+   "moment_id": "decidir"
+  },
+  {
+   "key": "drenaje",
+   "term": "Drenaje",
+   "definition": "Tubo fino que recoge el líquido de la herida los primeros días tras la cirugía.",
+   "moment_id": "cirugia"
+  },
+  {
+   "key": "linfedema",
+   "term": "Linfedema",
+   "definition": "Hinchazón del brazo que puede aparecer tras quitar ganglios de la axila o tras la radioterapia.",
+   "moment_id": "cirugia"
+  },
+  {
+   "key": "neoadyuvante",
+   "term": "Neoadyuvante",
+   "definition": "Tratamiento que se da antes de la cirugía, por ejemplo para reducir el tumor.",
+   "moment_id": "quimio"
+  },
+  {
+   "key": "adyuvante",
+   "term": "Adyuvante",
+   "definition": "Tratamiento que se da después de la cirugía para reducir el riesgo de recaída.",
+   "moment_id": "quimio"
+  },
+  {
+   "key": "port",
+   "term": "Port o reservorio",
+   "definition": "Pequeño dispositivo bajo la piel conectado a una vena para administrar la quimioterapia sin pinchar cada vez.",
+   "moment_id": "quimio"
+  },
+  {
+   "key": "radiodermitis",
+   "term": "Radiodermitis",
+   "definition": "Irritación de la piel en la zona tratada con radioterapia.",
+   "moment_id": "radio"
+  },
+  {
+   "key": "tamoxifeno",
+   "term": "Tamoxifeno",
+   "definition": "Fármaco hormonal que bloquea el efecto de los estrógenos en el tumor.",
+   "moment_id": "hormonal"
+  },
+  {
+   "key": "ia",
+   "term": "Inhibidores de la aromatasa",
+   "definition": "Fármacos hormonales que reducen la producción de estrógenos. Se usan sobre todo tras la menopausia.",
+   "moment_id": "hormonal"
+  },
+  {
+   "key": "seguimiento",
+   "term": "Seguimiento",
+   "definition": "Revisiones periódicas después de terminar el tratamiento.",
+   "moment_id": "despues"
+  },
+  {
+   "key": "recidiva",
+   "term": "Recidiva o recaída",
+   "definition": "Reaparición del cáncer después del tratamiento.",
+   "moment_id": "despues"
+  },
+  {
+   "key": "it",
+   "term": "Incapacidad temporal (IT)",
+   "definition": "La baja médica. Tiene una duración máxima y después la valora el INSS.",
+   "moment_id": "trabajo"
+  },
+  {
+   "key": "ip",
+   "term": "Incapacidad permanente",
+   "definition": "Prestación cuando la enfermedad impide trabajar de forma duradera. La valora el INSS.",
+   "moment_id": "trabajo"
+  },
+  {
+   "key": "discapacidad",
+   "term": "Grado de discapacidad",
+   "definition": "Reconocimiento oficial que puede dar acceso a ayudas y adaptaciones. Se solicita en tu comunidad autónoma.",
+   "moment_id": "trabajo"
+  },
+  {
+   "key": "paliativos",
+   "term": "Cuidados paliativos",
+   "definition": "Atención para controlar síntomas y mejorar la calidad de vida, en cualquier fase de la enfermedad.",
+   "moment_id": "meta"
+  },
+  {
+   "key": "ensayo",
+   "term": "Ensayo clínico",
+   "definition": "Estudio que prueba un tratamiento nuevo o una nueva forma de usarlo, con controles y consentimiento.",
+   "moment_id": "meta"
+  }
+ ],
+ "red": "https://www.comunidad.madrid/node/75479",
+ "grupos": {
+  "1": "Baja complejidad (grupo 1)",
+  "2": "Complejidad intermedia (grupo 2)",
+  "3": "Gran complejidad (grupo 3)"
+ }
+}

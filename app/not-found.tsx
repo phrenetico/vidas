@@ -1,0 +1,1 @@
+export default function NotFound() { return <div className="page narrow"><div className="wrap"><div className="card pad"><h2>No encontramos esta página</h2><a className="btn b1" href="/">Volver al inicio</a></div></div></div>; }
