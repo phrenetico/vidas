@@ -7,7 +7,7 @@ const RED = "https://www.comunidad.madrid/node/75479";
 type H = { id: string; name: string; municipality: string; kind: string; grupo: number | null; breast_unit: string | null; n: number };
 export default async function Hospitales({ searchParams }: { searchParams: Promise<{ t?: string; q?: string }> }) {
   const sp = await searchParams; const t = sp.t || "all"; const q = (sp.q || "").toLowerCase();
-  const H = await all<H>("SELECT h.*,(SELECT COUNT(*) FROM hospital_experiences e WHERE e.hospital_id=h.id AND e.status='approved') n FROM hospitals h ORDER BY h.kind DESC, h.grupo DESC, h.name");
+  const H = await all<H>("SELECT h.*,CAST((SELECT COUNT(*) FROM hospital_experiences e WHERE e.hospital_id=h.id AND e.status='approved') AS INTEGER) AS n FROM hospitals h ORDER BY h.kind DESC, h.grupo DESC, h.name");
   const acc = (h: H) => !!h.breast_unit && /acredit/i.test(h.breast_unit);
   const L = H.filter(h => (t === "all" || (t === "mama" ? acc(h) : h.kind === t)) && (!q || (h.name + " " + h.municipality).toLowerCase().includes(q)));
   return <div className="page"><div className="wrap"><Crumbs items={[["Inicio", "/"], ["Hospitales", ""]]} />

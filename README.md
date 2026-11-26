@@ -37,11 +37,31 @@ No hay respuestas, historias ni porcentajes inventados. «Qué esperar» y «Lo 
 - `app/`: páginas y rutas de la API (`/api/agent/*` para el agente, `/api/submit` para aportar, `/api/admin/*` para moderar).
 - `lib/agent.ts`: búsqueda en la base de datos y reglas del modelo.
 - `components/agent-core.ts`: el panel del agente en el navegador.
-- `db/schema.sql` y `db/seed.mjs`: esquema y carga inicial.
+- `db/client.mjs`: conexión a SQLite o Postgres.
+- `db/schema.sqlite.sql`, `db/schema.postgres.sql` y `db/seed.mjs`: esquemas y carga inicial.
 
-## Publicar en Vercel (más adelante)
+## Base de datos: SQLite hoy, Supabase mañana
 
-Vercel no guarda archivos, así que hace falta una base de datos en la nube. El código usa libSQL: basta con apuntar `DATABASE_URL` a una base libSQL alojada (por ejemplo Turso, `libsql://…`) y poner `DATABASE_AUTH_TOKEN`. Cambiar a Postgres exigiría reescribir `lib/db.ts` y las consultas.
+Todas las consultas pasan por `db/client.mjs`, que elige el motor según `DATABASE_URL`:
+
+| `DATABASE_URL` | Motor |
+|---|---|
+| `file:./db/vidas.db` | SQLite local (por defecto) |
+| `libsql://…` + `DATABASE_AUTH_TOKEN` | SQLite en la nube (Turso) |
+| `postgresql://…` | Postgres: Supabase, Neon… |
+
+Para pasar a Supabase: crea el proyecto, pon su cadena de conexión en `DATABASE_URL` y ejecuta `npm run db:setup`. Usa `db/schema.postgres.sql` automáticamente. Probado con SQLite y con Postgres 18.
+
+Reglas para que el SQL valga en los dos:
+- Escribe los parámetros con `?`. En Postgres se traducen solos a `$1, $2…`.
+- Los `INSERT` devuelven el `id` en ambos casos con `run()`.
+- Las fechas se pasan desde el código con `now()`; no uses funciones propias de un motor (`datetime('now')`, `now()` de SQL).
+- Envuelve los recuentos en `CAST(COUNT(*) AS INTEGER)`: Postgres devuelve `COUNT` como texto.
+- Si cambias el esquema, cambia los dos archivos `db/schema.*.sql`.
+
+Los datos que ya haya en SQLite no se pasan solos a Postgres: habría que exportarlos e importarlos.
+
+En Vercel no sirve SQLite local, porque no guarda archivos: hace falta Turso o Postgres.
 
 ## Pendiente antes de abrirlo al público
 

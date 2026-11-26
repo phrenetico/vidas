@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 export default async function Home() {
   const M = await getMoments();
   const mom = M.filter(m => m.kind === "momento"), tem = M.filter(m => m.kind === "tema");
-  const nh = (await all<{ n: number }>("SELECT COUNT(*) n FROM hospitals"))[0].n;
+  const nh = (await all<{ n: number }>("SELECT CAST(COUNT(*) AS INTEGER) AS n FROM hospitals"))[0].n;
   const recent = await all<{ q: string; mid: string | null; a: string; who: string }>(`SELECT q.text q,q.moment_id mid,a.text a,a.who FROM answers a JOIN questions q ON q.id=a.question_id WHERE a.status='approved' AND q.status='published' ORDER BY a.id DESC LIMIT 3`);
   const T = Object.fromEntries(M.map(m => [m.id, m]));
   const step = (m: typeof M[0]) => <a key={m.id} className="step" href={`/momento/${m.id}`}><span className="n" style={{ ["--c" as string]: m.color }}><Ic n={m.icon} s={28} /></span><span><h3>{m.title}</h3><p>{m.subtitle}</p></span></a>;

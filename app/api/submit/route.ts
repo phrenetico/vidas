@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { one, run } from "@/lib/db";
+import { one, run, now } from "@/lib/db";
 import { captureDef } from "@/lib/capture";
 import { CRISIS, norm } from "@/lib/agent";
 /* Todo lo que aporta la gente entra como 'pending' y solo se publica tras moderarlo en /admin. */
@@ -8,7 +8,7 @@ const S = (v: unknown, n = 2000) => String(v ?? "").trim().slice(0, n);
 async function contributor(email: string) {
   const ex = await one<{ id: number; role: string; verified: number; profession: string | null }>("SELECT id,role,verified,profession FROM contributors WHERE email=?", [email]);
   if (ex) return ex;
-  const r = await run("INSERT INTO contributors(email,consent_at) VALUES(?,datetime('now'))", [email]);
+  const r = await run("INSERT INTO contributors(email,consent_at) VALUES(?,?)", [email, now()]);
   return { id: r.id, role: "paciente", verified: 0, profession: null };
 }
 export async function POST(req: Request) {

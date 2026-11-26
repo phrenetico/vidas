@@ -1,4 +1,4 @@
--- VIDAS · esquema (SQLite / libSQL). Todo lo que aporta la gente entra como 'pending' y se publica al moderarlo.
+-- VIDAS · esquema SQLite. Todo lo que aporta la gente entra como 'pending' y se publica al moderarlo.
 CREATE TABLE IF NOT EXISTS moments(id TEXT PRIMARY KEY, ord INTEGER, kind TEXT, phase TEXT, icon TEXT, color TEXT, title TEXT, subtitle TEXT, intro TEXT);
 CREATE TABLE IF NOT EXISTS moment_questions(id INTEGER PRIMARY KEY AUTOINCREMENT, moment_id TEXT, key TEXT, text TEXT, options TEXT, allow_free INTEGER DEFAULT 0, ord INTEGER, audience TEXT DEFAULT 'all');
 CREATE TABLE IF NOT EXISTS contributors(id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT UNIQUE, consent_at TEXT, role TEXT DEFAULT 'paciente', profession TEXT, license TEXT, verified INTEGER DEFAULT 0, created_at TEXT DEFAULT CURRENT_TIMESTAMP);
