@@ -1,6 +1,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { all } from "./db";
 import { MIN_N, storyFields, approvedStories, dist, getMoments } from "./data";
+import { TRAMITES, ENSAYOS } from "./views";
 
 /* El agente NO responde con conocimiento propio: busca en la base de VIDAS y el modelo solo redacta con lo encontrado. */
 export type Doc = { id: string; mid: string; kind: string; label: string; text: string; href: string };
@@ -22,7 +23,7 @@ const GUESS: [string, RegExp][] = [
   ["familiar", /mi madre|mi mujer|mi hermana|cuidador|acompan/], ["pareja", /pareja|sexual|sequedad|libido/],
   ["animo", /miedo|ansiedad|triste|llor|animo|psicolog|angust/], ["casa", /hijo|hija|ninos|contarlo|contarselo/]];
 export const guess = (q: string) => { const n = norm(q); const g = GUESS.find(([, r]) => r.test(n)); return g ? g[0] : ""; };
-const KINDL: Record<string, string> = { paciente: "Paciente", indice: "Foros", fragmento: "Foros", estudio: "Estudio", oficial: "Oficial", historias: "Historias", profesional: "Profesional", consulta: "Para tu consulta", palabra: "Palabras", hospital: "Hospital" };
+const KINDL: Record<string, string> = { paciente: "Paciente", indice: "Foros", fragmento: "Foros", estudio: "Estudio", oficial: "Oficial", historias: "Historias", profesional: "Profesional", consulta: "Para tu consulta", palabra: "Palabras", hospital: "Hospital", vidas: "VIDAS" };
 
 export async function buildDocs(): Promise<Doc[]> {
   const D: Doc[] = []; let n = 0;
@@ -44,6 +45,11 @@ export async function buildDocs(): Promise<Doc[]> {
     add(c.moment_id, "consulta", `Para tu consulta · ${T[c.moment_id] || ""}`, c.text, "/momento/" + c.moment_id);
   for (const t of await all<{ moment_id: string | null; term: string; definition: string }>("SELECT moment_id,term,definition FROM terms WHERE status='approved'"))
     add(t.moment_id || "", "palabra", `Palabras · ${t.term}`, `${t.term}: ${t.definition}`, t.moment_id ? "/momento/" + t.moment_id : "/glosario");
+  for (const m of moments) add(m.id, "vidas", m.title, m.intro + ((m as unknown as { notice?: string }).notice ? " " + (m as unknown as { notice: string }).notice : ""), "/momento/" + m.id);
+  for (const t of await all<{ moment_id: string; text: string }>("SELECT moment_id,text FROM tips WHERE status='approved'"))
+    add(t.moment_id, "paciente", `Lo que a otras les ayudó · ${T[t.moment_id] || ""}`, t.text + ".", "/momento/" + t.moment_id);
+  for (const t of TRAMITES) add("trabajo", "oficial", `Trámites · ${t[1]}`, `${t[1]}: ${t[2]} ${t[3]}`, "/tramites");
+  for (const e of ENSAYOS) add("meta", "oficial", `Ensayos · ${e[0]}`, `${e[0]}: ${e[1]}`, "/ensayos");
   for (const h of await all<{ id: string; name: string; municipality: string; kind: string; breast_unit: string | null; note: string | null }>("SELECT * FROM hospitals"))
     add("", "hospital", h.name, `${h.name} (${h.municipality}), ${h.kind === "pub" ? "red pública, Servicio Madrileño de Salud" : "sanidad privada"}.${h.breast_unit ? " Mama: " + h.breast_unit + "." : ""}${h.note ? " " + h.note : ""}`, "/hospital/" + h.id);
   return D;

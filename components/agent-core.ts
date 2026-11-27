@@ -109,6 +109,7 @@ function sendPending() {
   const P = A.pend; if (!P) return; A.flow = { type: "send", vals: {}, free: {}, turns: 0 }; render();
   needEmail("Para avisarte cuando te respondan,", async () => {
     const r = await submit("question", { text: P.q, mid: P.mid }); A.flow = null; render(); if (!r) return;
+    try { const ids = JSON.parse(localStorage.getItem("vidas-mine") || "[]"); ids.push(r.id); localStorage.setItem("vidas-mine", JSON.stringify(ids.slice(-50))); } catch { /* sin almacenamiento */ }
     say(r.urgent ? crisisHTML() : `<p><b>Enviada.</b> Primero la revisamos y luego la verán pacientes que han pasado por lo mismo y, si toca, un profesional. Te escribiré cuando tenga respuesta.</p>`);
   });
 }

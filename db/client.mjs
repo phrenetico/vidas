@@ -5,7 +5,7 @@
 export function makeDb(url = process.env.DATABASE_URL || "file:./db/vidas.db") {
   if (/^postgres(ql)?:\/\//.test(url)) {
     let sql;
-    const conn = async () => (sql ??= (await import("postgres")).default(url, { max: 5, idle_timeout: 20 }));
+    const conn = async () => (sql ??= (await import("postgres")).default(url, { max: 5, idle_timeout: 20, onnotice: () => {} }));
     const toPg = s => { let i = 0; return s.replace(/\?/g, () => "$" + ++i); };
     return {
       dialect: "postgres",

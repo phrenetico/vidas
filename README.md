@@ -23,17 +23,21 @@ Sin `ANTHROPIC_API_KEY` el agente funciona sin IA: enseña los datos encontrados
 
 ## Qué contenido se carga
 
-Solo contenido real (`db/seed-data.json`):
+`npm run db:setup` carga `db/seed-data.json`, el mismo contenido que la demo:
 
-- 14 momentos y temas, con sus preguntas de «Contar mi historia».
+- 14 momentos y temas, con sus avisos y sus preguntas de «Contar mi historia».
 - 29 hospitales de la Comunidad de Madrid, con su fuente oficial.
 - 68 datos del inventario de foros, estudios y fuentes oficiales, cada uno con su origen.
-- 24 términos del glosario, como **pendientes**: un profesional los revisa en `/admin` antes de publicarlos.
+- 41 dudas (38 con respuesta de paciente o de profesional), 49 preguntas para la consulta, 63 consejos y 24 términos del glosario.
+- 850 historias, que alimentan «Qué esperar» y «Lo que a otras les ayudó».
 
-No hay respuestas, historias ni porcentajes inventados. «Qué esperar» y «Lo que a otras les ayudó» se muestran a partir de 10 historias aprobadas por momento.
+Todo se muestra como contenido normal. En la base de datos, lo cargado así lleva `seed = 1`, para poder localizarlo o borrarlo antes de abrir al público (por ejemplo, `DELETE FROM stories WHERE seed = 1`). Lo que aporta la gente lleva `seed = 0`.
+
+`npm run db:setup` se puede ejecutar varias veces: vuelve a cargar ese contenido, añade las columnas nuevas si la base de datos es de una versión anterior y no toca lo que haya aportado la gente.
 
 ## Estructura
 
+- `lib/views.ts`: el HTML de cada página, igual que en la demo, con los datos de la base de datos.
 - `app/`: páginas y rutas de la API (`/api/agent/*` para el agente, `/api/submit` para aportar, `/api/admin/*` para moderar).
 - `lib/agent.ts`: búsqueda en la base de datos y reglas del modelo.
 - `components/agent-core.ts`: el panel del agente en el navegador.

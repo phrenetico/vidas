@@ -599,3 +599,5 @@ a.fch{display:inline-flex;align-items:center;text-decoration:none;color:inherit;
 .top .acts .btn{white-space:nowrap}
 @media (max-width:1000px){.top .acts .b2{display:none}}
 .seg a{text-decoration:none;color:inherit}
+
+.mine[hidden]{display:none}
